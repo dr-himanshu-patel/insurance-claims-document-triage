@@ -1,0 +1,11 @@
+{
+  "train_claims": 120,
+  "test_claims": 80,
+  "classification_accuracy": 1.0,
+  "field_extraction_accuracy": 1.0,
+  "straight_through_rate": 0.263,
+  "unsafe_automations": 0,
+  "human_review_rate": 0.738,
+  "review_queue_precision": 1.0,
+  "latency_ms_per_claim": 0.056
+}
